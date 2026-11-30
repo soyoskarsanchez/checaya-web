@@ -70,9 +70,11 @@ h2{font-size:38px;font-weight:800;letter-spacing:-.5px;text-align:center}
 .fila span:not(:first-child){text-align:right}
 .fila .m{font-weight:800;color:var(--verde-claro)}
 .fila .a s{color:#8EA0AC;font-size:13px;margin-right:8px}.fila .a b{font-weight:800;color:var(--verde-claro)}
+.fila .capacidad small{display:block;color:#B8C4CC;font-size:12px;line-height:1.35;margin-top:3px}
+.fila .a{white-space:nowrap}.fila .m{white-space:nowrap}
 .oferta{max-width:760px;margin:0 auto 18px;text-align:center}.oferta .pill{margin-bottom:0;font-size:16px;padding:9px 20px}
 .promo-nota{max-width:760px;margin:16px auto 0;background:var(--navy2);border-left:4px solid var(--verde-claro);border-radius:12px;padding:14px 18px;font-size:14px;color:#C9D3DA;text-align:left}
-@media(max-width:600px){.fila{padding:13px 14px;font-size:14px}.fila .a s{display:block;margin:0}}
+@media(max-width:600px){.fila{grid-template-columns:.95fr 1.1fr .85fr 1fr;gap:6px;padding:13px 10px;font-size:12px}.fila.enc{font-size:11px}.fila .a s{display:block;margin:0;font-size:11px}.fila .capacidad small{font-size:10px}.precios .wrap{padding:0 12px}}
 .reglas{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;max-width:1000px;margin:34px auto 0}
 .regla{background:var(--navy2);border-radius:14px;padding:18px;font-size:14px;color:#C9D3DA}
 .regla b{display:block;color:#fff;margin-bottom:4px}
@@ -149,7 +151,7 @@ footer a:hover{color:#fff}
 
 <section id="funciones" class="funciones"><div class="wrap">
  <h2>Todo lo que tu negocio necesita</h2>
- <p class="lead">Pensado para talleres, comercios, restaurantes, consultorios y cuadrillas de 5 a 100 personas.</p>
+ <p class="lead">Pensado para talleres, comercios, restaurantes, consultorios y empresas de hasta 1,000 empleados.</p>
  <div class="grid-f">
   <div class="f"><div class="ico"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><h3>Firma digital</h3><p>Cada registro va firmado. Las correcciones quedan registradas y visibles.</p></div>
   <div class="f"><div class="ico"><svg viewBox="0 0 24 24"><path d="M2 8.8a15 15 0 0 1 20 0"/><path d="M5 12.5a10 10 0 0 1 14 0"/><line x1="3" y1="3" x2="21" y2="21"/></svg></div><h3>Funciona sin internet</h3><p>Se checa aunque no haya señal. Los datos nunca salen de tu negocio sin tu permiso.</p></div>
@@ -162,15 +164,15 @@ footer a:hover{color:#fff}
 
 <section id="precios" class="precios"><div class="wrap">
  <h2>Precios claros, sin letras chiquitas</h2>
- <p class="lead">Solo paga el dueño o supervisor. Prueba gratis 15 días.</p>
- <div class="oferta"><span class="pill">¡Oferta de lanzamiento! Paga 5 meses y disfruta 12</span></div>
- <div class="tabla" id="tabla"><div class="fila enc"><span>Plan</span><span>Empleados</span><span>Mensual</span><span>Anual</span></div></div>
- <p class="nota" style="text-align:center;margin-top:14px">Precios en pesos mexicanos con IVA incluido. ¿Más de 1,000 empleados? Escríbenos.</p>
- <p class="promo-nota"><b style="color:#fff">Promoción de lanzamiento:</b> todas las anualidades con 50% de descuento. Comienza cuando ChecaYa esté disponible oficialmente en Google Play y termina el 31 de mayo de 2027. A partir del 1 de junio de 2027, las nuevas contrataciones anuales y las renovaciones posteriores serán a precio regular. Las mensualidades conservan su precio regular.</p>
+ <p class="lead">Solo paga el dueño o supervisor. Prueba gratis de 15 días al lanzamiento, según elegibilidad.</p>
+ <div class="oferta"><span class="pill">¡Próxima oferta de lanzamiento! Paga 5 meses y disfruta 12</span></div>
+ <div class="tabla" id="tabla"><div class="fila enc"><span>Plan</span><span>Capacidad</span><span>Mensual</span><span>Anual</span></div></div>
+ <p class="nota" style="text-align:center;margin-top:14px">Precios de lanzamiento en pesos mexicanos con IVA incluido. Capacidad máxima de empleados y checadores por plan. ¿Más de 1,000 empleados? Escríbenos.</p>
+ <p class="promo-nota"><b style="color:#fff">Promoción de lanzamiento:</b> 50% de descuento sobre la anualidad regular durante el primer año. Estará disponible desde el lanzamiento oficial de ChecaYa en Google Play hasta el 31 de mayo de 2027. A partir del 1 de junio de 2027, las nuevas contrataciones anuales serán a precio regular. Todas las renovaciones posteriores al primer año promocional serán a precio regular. Las mensualidades conservan su precio regular.</p>
  <div class="reglas">
-  <div class="regla"><b>Empleados gratis</b>Checadores, celulares de empleados y sucursales sin costo.</div>
+  <div class="regla"><b>Empleados gratis</b>Los empleados y checadores no pagan por separado. Se aplican los límites del plan contratado.</div>
   <div class="regla"><b>Cambia cuando quieras</b>Sube o baja de plan en cualquier momento.</div>
-  <div class="regla"><b>Sucursales</b>Desde el Plan 20, ilimitadas.</div>
+  <div class="regla"><b>Sucursales</b>Desde el Plan 20, ilimitadas, dentro de los límites de empleados y checadores del plan.</div>
   <div class="regla"><b>Tus datos siempre</b>Si dejas de pagar, nadie deja de checar y puedes exportar todo.</div>
  </div>
 </div></section>
@@ -211,10 +213,11 @@ footer a:hover{color:#fff}
 </div></footer>
 
 <script>
-const planes=[['Plan 10','Hasta 10',99,990],['Plan 20','Hasta 20',149,1490],['Plan 50','Hasta 50',299,2990],['Plan 100','Hasta 100',499,4990],['Plan 200','Hasta 200',899,8990],['Plan 500','Hasta 500',1999,19990],['Plan 500+','Hasta 1,000',3499,34990]];
-const f=n=>'$'+n.toLocaleString('es-MX');
+const planes=[['Plan Micro',5,75,1],['Plan 10',10,99,1],['Plan 20',20,149,2],['Plan 50',50,299,5],['Plan 100',100,499,10],['Plan 300',300,1199,30],['Plan 500',500,1799,50],['Plan 1000',1000,2999,100]];
+const f=n=>'$'+new Intl.NumberFormat('en-US',{maximumFractionDigits:0}).format(n);
+const nf=n=>new Intl.NumberFormat('en-US').format(n);
 const t=document.getElementById('tabla');
-planes.forEach(([n,e,m,a])=>{t.insertAdjacentHTML('beforeend',`<div class="fila"><span>${n}</span><span>${e}</span><span class="m">${f(m)}</span><span class="a"><s>${f(a)}</s><b>${f(a/2)}</b></span></div>`)});
+planes.forEach(([n,e,m,c])=>{const a=m*10;t.insertAdjacentHTML('beforeend',`<div class="fila"><span>${n}</span><span class="capacidad">Hasta ${nf(e)}<small>${nf(c)} ${c===1?'checador':'checadores'}</small></span><span class="m">${f(m)}</span><span class="a"><s>${f(a)}</s><b>${f(a/2)}</b></span></div>`)});
 </script>
 </body>
 </html>
